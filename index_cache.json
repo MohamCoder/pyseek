@@ -1,0 +1,169 @@
+{
+  "inverted": {
+    "pyseek": [
+      "architecture.md"
+    ],
+    "architecture": [
+      "architecture.md"
+    ],
+    "inverted": [
+      "architecture.md"
+    ],
+    "index": [
+      "architecture.md"
+    ],
+    "maps": [
+      "architecture.md"
+    ],
+    "every": [
+      "architecture.md"
+    ],
+    "normalized": [
+      "architecture.md"
+    ],
+    "word": [
+      "architecture.md"
+    ],
+    "python": [
+      "architecture.md",
+      "python_notes.txt"
+    ],
+    "set": [
+      "architecture.md",
+      "python_notes.txt"
+    ],
+    "document": [
+      "architecture.md"
+    ],
+    "ids": [
+      "architecture.md"
+    ],
+    "intersection": [
+      "architecture.md"
+    ],
+    "powers": [
+      "architecture.md"
+    ],
+    "fast": [
+      "architecture.md"
+    ],
+    "boolean": [
+      "architecture.md"
+    ],
+    "search": [
+      "architecture.md",
+      "python_notes.txt"
+    ],
+    "without": [
+      "architecture.md"
+    ],
+    "external": [
+      "architecture.md"
+    ],
+    "databases": [
+      "architecture.md"
+    ],
+    "like": [
+      "architecture.md"
+    ],
+    "sqlite": [
+      "architecture.md"
+    ],
+    "dictionaries": [
+      "python_notes.txt"
+    ],
+    "provide": [
+      "python_notes.txt"
+    ],
+    "average": [
+      "python_notes.txt"
+    ],
+    "lookup": [
+      "python_notes.txt"
+    ],
+    "time": [
+      "python_notes.txt"
+    ],
+    "vocabulary": [
+      "python_notes.txt"
+    ],
+    "terms": [
+      "python_notes.txt"
+    ],
+    "combining": [
+      "python_notes.txt"
+    ],
+    "tf": [
+      "python_notes.txt"
+    ],
+    "idf": [
+      "python_notes.txt"
+    ],
+    "ranking": [
+      "python_notes.txt"
+    ],
+    "operations": [
+      "python_notes.txt"
+    ],
+    "makes": [
+      "python_notes.txt"
+    ],
+    "local": [
+      "python_notes.txt"
+    ],
+    "cli": [
+      "python_notes.txt"
+    ],
+    "instantaneous": [
+      "python_notes.txt"
+    ]
+  },
+  "tf": {
+    "architecture.md": {
+      "pyseek": 1,
+      "architecture": 1,
+      "inverted": 1,
+      "index": 1,
+      "maps": 1,
+      "every": 1,
+      "normalized": 1,
+      "word": 1,
+      "python": 1,
+      "set": 2,
+      "document": 1,
+      "ids": 1,
+      "intersection": 1,
+      "powers": 1,
+      "fast": 1,
+      "boolean": 1,
+      "search": 1,
+      "without": 1,
+      "external": 1,
+      "databases": 1,
+      "like": 1,
+      "sqlite": 1
+    },
+    "python_notes.txt": {
+      "python": 1,
+      "dictionaries": 1,
+      "provide": 1,
+      "average": 1,
+      "lookup": 1,
+      "time": 1,
+      "vocabulary": 1,
+      "terms": 1,
+      "combining": 1,
+      "tf": 1,
+      "idf": 1,
+      "ranking": 1,
+      "set": 1,
+      "operations": 1,
+      "makes": 1,
+      "local": 1,
+      "cli": 1,
+      "search": 1,
+      "instantaneous": 1
+    }
+  },
+  "doc_count": 2
+}

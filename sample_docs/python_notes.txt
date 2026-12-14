@@ -1,0 +1,2 @@
+Python dictionaries provide O(1) average lookup time for vocabulary terms.
+Combining TF-IDF ranking with set operations makes local CLI search instantaneous.
